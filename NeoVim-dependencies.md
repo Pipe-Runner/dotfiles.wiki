@@ -1,0 +1,2 @@
+- VimPlug (Package Manager)
+- https://github.com/neoclide/coc.nvim/wiki/Install-coc.nvim (Code competition plugin)
