@@ -1,2 +1,3 @@
 - VimPlug (Package Manager)
 - https://github.com/neoclide/coc.nvim/wiki/Install-coc.nvim (Code competition plugin)
+- https://github.com/morhetz/gruvbox/wiki/Installation (Color scheme)
