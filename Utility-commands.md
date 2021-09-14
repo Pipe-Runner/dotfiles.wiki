@@ -1,0 +1,1 @@
+- `sudo baobab` Opens the disk analyser in sudo mode
