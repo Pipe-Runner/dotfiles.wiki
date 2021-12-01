@@ -1,0 +1,4 @@
+- http://simpledesktops.com/
+- https://wallpaperaccess.com/minimalistic
+- https://www.uhdpaper.com/
+- https://wallhaven.cc/toplist?page=8
