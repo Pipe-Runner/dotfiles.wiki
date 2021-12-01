@@ -1,0 +1,1 @@
+Font download should be the same for both Mac and Ubuntu. I am using FiraCode Nerd Font.
