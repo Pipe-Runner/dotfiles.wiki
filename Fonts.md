@@ -4,8 +4,8 @@ Font download should be the same for both Mac and Ubuntu. I am using FiraCode Ne
 
 ![](https://user-images.githubusercontent.com/19551058/144242423-0cb264c1-cc3e-47ee-889d-64fe28f98028.png)
 
-Now you can use this font in VS code by setting it like this:
-![](https://user-images.githubusercontent.com/19551058/144242718-437199f6-df31-478b-937a-1df77624dc65.png)
+Now you can use this font in VS code by setting it like this (keep in mind that in VS code the font name has to match exactly with what is shown in font manager):
+![](https://user-images.githubusercontent.com/19551058/144243408-8f7939c6-3e28-4a85-96ce-1783a4eb0da5.png)
 **Enable font ligature as well.**
 
 And also enable it in the shell-emulator like this:
