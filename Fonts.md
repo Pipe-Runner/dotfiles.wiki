@@ -11,6 +11,6 @@ Now you can use this font in VS code by setting it like this (keep in mind that 
 And also enable it in the shell-emulator like this:
 ![](https://user-images.githubusercontent.com/19551058/144243048-c8f18c77-9671-405c-9f11-1d2db09b10fc.png)
 
-> Due to a bug in gnome-terminal will only show fonts with spacing 100. If it doesn't show up in the emulator, there are two ways to fix this:
+Due to a bug in the gnome-terminal will only show fonts with spacing 100. If it doesn't show up in the emulator, there are two ways to fix this:
 - https://superuser.com/a/1336614
 - `dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font  "'FiraCode Nerd Font Mono 12'"` - where the ID here is the profile ID that can be found from the current terminal profile.
