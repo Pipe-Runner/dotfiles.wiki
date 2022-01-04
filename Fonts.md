@@ -10,3 +10,5 @@ Now you can use this font in VS code by setting it like this (keep in mind that 
 
 And also enable it in the shell-emulator like this:
 ![](https://user-images.githubusercontent.com/19551058/144243048-c8f18c77-9671-405c-9f11-1d2db09b10fc.png)
+
+> If it doesn't show up in the emulator, try this https://askubuntu.com/a/1273860/1010426
