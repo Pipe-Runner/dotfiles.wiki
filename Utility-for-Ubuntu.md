@@ -5,3 +5,7 @@ to rebind `print` key follow this [link](https://askubuntu.com/questions/1036473
 
 ### Code Editor
 I am going to use VS Code, and Sign in with **Github** to sync up all the settings and extensions.
+
+### Screen Recording
+Use `simplescreenrecorder`
+https://linuxhint.com/install_simple_screen_recorder_ubuntu/
