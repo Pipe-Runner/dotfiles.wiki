@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/457617/are-there-any-gui-apps-that-can-create-desktop-files
