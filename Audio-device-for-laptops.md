@@ -1,0 +1,1 @@
+https://wolfgang-ziegler.com/blog/prevent-changing-of-default-ubuntu-sound-device
