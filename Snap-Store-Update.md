@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/1411834/cant-refresh-snap-store
