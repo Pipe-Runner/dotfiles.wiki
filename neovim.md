@@ -1,3 +1,6 @@
+# Version
+We need a version as high as 0.8 for all the plugins to work
+
 # Plugin Manager
 - https://github.com/junegunn/vim-plug/wiki/tutorial
 
