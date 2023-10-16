@@ -4,3 +4,11 @@
 
 
 If stuck with a blinking cursor, Try Alt+Ctrl+F(1/2/3/4/5/6). This will open the command line.
+
+```
+sudo apt purge ~nvidia
+sudo apt autoremove
+sudo apt clean
+
+sudo apt nvidia-driver-535 // this will install 535
+```
