@@ -17,4 +17,4 @@ This setting must be turned on for best performance
 ![image](https://github.com/user-attachments/assets/55f7f603-4277-4e76-bf3d-d136b8f07d9d)
 
 # Display setting not being save
-https://askubuntu.com/questions/996502/display-settings-are-not-saved
+https://askubuntu.com/a/1435492/1010426
