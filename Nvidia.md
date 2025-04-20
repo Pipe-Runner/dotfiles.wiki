@@ -12,3 +12,6 @@ sudo apt clean
 
 sudo apt nvidia-driver-535 // this will install 535
 ```
+
+This setting must be turned on for best performance
+![image](https://github.com/user-attachments/assets/55f7f603-4277-4e76-bf3d-d136b8f07d9d)
